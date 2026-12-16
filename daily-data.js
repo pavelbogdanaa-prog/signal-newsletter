@@ -1,99 +1,99 @@
 window.SIGNAL_DATA = {
-  "date": "Tuesday · December 15, 2026",
+  "date": "Wednesday · December 16, 2026",
   "alert": {
     "type": "warning",
     "icon": "⚠️",
-    "title": "Global Markets Dip Amidst Economic Uncertainty",
-    "body": "Major indices experienced declines today as investors digest mixed economic data and anticipate future policy shifts."
+    "title": "Global Markets Tumble",
+    "body": "Major indices across the US, Europe, and Asia experienced significant declines today, reflecting growing investor concerns over inflation and interest rate hikes."
   },
   "ticker": [
     {
       "label": "S&P 500",
-      "value": "6,984.58",
+      "value": "6,893.46",
       "dir": "down",
-      "arrow": "▼ 1.15%"
+      "arrow": "▼ 1.30%"
     },
     {
       "label": "NASDAQ",
-      "value": "23,308.75",
+      "value": "23,106.43",
       "dir": "down",
-      "arrow": "▼ 1.18%"
+      "arrow": "▼ 0.87%"
     },
     {
       "label": "Dow Jones",
-      "value": "48,499.55",
+      "value": "47,713.51",
       "dir": "down",
-      "arrow": "▼ 1.01%"
+      "arrow": "▼ 1.62%"
     },
     {
       "label": "DAX",
-      "value": "25,315.60",
-      "dir": "down",
-      "arrow": "▼ 1.13%"
+      "value": "25,358.32",
+      "dir": "up",
+      "arrow": "▲ 0.17%"
     },
     {
       "label": "Nikkei 225",
-      "value": "58,268.43",
-      "dir": "up",
-      "arrow": "▲ 1.22%"
+      "value": "56,972.86",
+      "dir": "down",
+      "arrow": "▼ 2.92%"
     },
     {
       "label": "Hang Seng",
-      "value": "22,227.41",
+      "value": "21,722.71",
       "dir": "down",
-      "arrow": "▼ 0.88%"
+      "arrow": "▼ 2.73%"
     }
   ],
   "market": [
     {
       "label": "S&P 500",
-      "value": "6,984.58",
-      "change": "▼ 1.15%",
+      "value": "6,893.46",
+      "change": "▼ 1.30%",
       "dir": "down"
     },
     {
       "label": "NASDAQ",
-      "value": "23,308.75",
-      "change": "▼ 1.18%",
+      "value": "23,106.43",
+      "change": "▼ 0.87%",
       "dir": "down"
     },
     {
       "label": "Dow Jones",
-      "value": "48,499.55",
-      "change": "▼ 1.01%",
+      "value": "47,713.51",
+      "change": "▼ 1.62%",
       "dir": "down"
     },
     {
       "label": "DAX",
-      "value": "25,315.60",
-      "change": "▼ 1.13%",
-      "dir": "down"
-    },
-    {
-      "label": "Nikkei 225",
-      "value": "58,268.43",
-      "change": "▲ 1.22%",
+      "value": "25,358.32",
+      "change": "▲ 0.17%",
       "dir": "up"
     },
     {
+      "label": "Nikkei 225",
+      "value": "56,972.86",
+      "change": "▼ 2.92%",
+      "dir": "down"
+    },
+    {
       "label": "Hang Seng",
-      "value": "22,227.41",
-      "change": "▼ 0.88%",
+      "value": "21,722.71",
+      "change": "▼ 2.73%",
       "dir": "down"
     }
   ],
-  "marketSummary": "Global markets showed a cautious sentiment today, with most major indices trading in the red. Investors are weighing inflation concerns against signs of economic resilience, leading to a broadly subdued trading environment. Energy prices saw a slight dip, while gold experienced a minor decline.",
+  "marketSummary": "A sea of red dominated global markets today as investors reacted to persistent inflation fears and the prospect of further interest rate increases. The S&P 500, NASDAQ, and Dow Jones all saw substantial drops, mirroring downturns in Asian and European bourses. Gold prices edged higher, indicating a flight to safety amidst the market turmoil.",
   "stocks": [
     {
       "ticker": "RHM.DE",
       "name": "Rheinmetall AG · XETRA",
-      "price": "€811.00",
-      "change": "▼ 0.37%",
+      "price": "€801.40",
+      "change": "▼ 1.18%",
       "dir": "down",
-      "news": "<strong>🔑 Today:</strong> Rheinmetall AG's automotive division reported strong order intake, signaling continued demand for its components. However, broader market weakness impacted the stock's performance.",
-      "outlook": "Rheinmetall is well-positioned for growth in the evolving automotive landscape, with a focus on sustainable mobility solutions expected to drive future performance.",
-      "badge": "🚗 Automotive Leader",
-      "badgeClass": "badge-buy"
+      "news": "<strong>🔑 Today:</strong> Rheinmetall AG (RHM.DE) faced selling pressure along with the broader European market, despite ongoing geopolitical tensions that typically benefit defense contractors. Investors are likely reassessing growth prospects amidst rising interest rates.",
+      "outlook": "Rheinmetall's long-term outlook remains robust due to increased defense spending globally, but near-term volatility is expected.",
+      "badge": "🛡️ Defense Strength",
+      "badgeClass": "badge-hold"
     },
     {
       "ticker": "NVDA",
@@ -101,19 +101,19 @@ window.SIGNAL_DATA = {
       "price": "$123.62",
       "change": "▼ 3.07%",
       "dir": "down",
-      "news": "<strong>🔑 Today:</strong> Nvidia faced selling pressure, likely influenced by broader tech sector weakness and ongoing semiconductor industry adjustments. Investors are closely watching for new AI hardware announcements.",
-      "outlook": "Nvidia remains a key player in AI and high-performance computing, with continued innovation expected to support its long-term growth trajectory.",
-      "badge": "💡 AI Innovator",
+      "news": "<strong>🔑 Today:</strong> NVIDIA (NVDA) shares declined as the tech sector broadly retreated. Concerns over semiconductor demand in a slowing global economy and potential supply chain disruptions continue to weigh on the stock.",
+      "outlook": "NVIDIA's dominance in AI and gaming provides a strong foundation, but macroeconomic headwinds could temper growth in the coming year.",
+      "badge": "⚡ AI Leader",
       "badgeClass": "badge-buy"
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices · NASDAQ",
-      "price": "N/A",
-      "change": "→ 0.0%",
-      "dir": "flat",
-      "news": "<strong>🔑 Today:</strong> Advanced Micro Devices saw no significant price movement, indicating a period of consolidation as the company prepares for its next product cycle. Market participants are anticipating updates on their data center and AI chip offerings.",
-      "outlook": "AMD's strategic expansion into data center and AI markets presents a significant growth opportunity, positioning it as a strong competitor in the semiconductor space.",
+      "price": "$408.50",
+      "change": "▼ 2.80%",
+      "dir": "down",
+      "news": "<strong>🔑 Today:</strong> Advanced Micro Devices (AMD) followed NVIDIA lower, as the semiconductor industry experienced a widespread sell-off. Investors are closely watching for any signs of weakening consumer and enterprise spending on technology.",
+      "outlook": "AMD's competitive product roadmap positions it well for future market share gains, though it remains susceptible to broader industry cycles.",
       "badge": "🚀 Chip Challenger",
       "badgeClass": "badge-hold"
     },
@@ -123,9 +123,9 @@ window.SIGNAL_DATA = {
       "price": "$428.19",
       "change": "▼ 2.66%",
       "dir": "down",
-      "news": "<strong>🔑 Today:</strong> Microsoft experienced a decline, mirroring the broader tech market's downturn. Investors are keenly awaiting further details on their cloud computing advancements and AI integrations.",
-      "outlook": "Microsoft's diversified business model, with a strong emphasis on cloud services and AI, provides a robust foundation for sustained growth and market leadership.",
-      "badge": "☁️ Cloud Giant",
+      "news": "<strong>🔑 Today:</strong> Microsoft (MSFT) saw its stock price fall as part of a wider tech sector decline. Despite strong fundamentals in cloud computing and enterprise software, the company is not immune to the current risk-off sentiment.",
+      "outlook": "Microsoft's diversified business model and strong Azure growth offer resilience, making it a relatively safe bet in the tech landscape.",
+      "badge": "☁️ Cloud Powerhouse",
       "badgeClass": "badge-buy"
     }
   ],
@@ -133,92 +133,92 @@ window.SIGNAL_DATA = {
     {
       "ticker": "EUNL.DE",
       "name": "iShares Core MSCI World UCITS ETF · XETRA",
-      "stats": "Price: €126.64\nChange: ▼ 0.24%\nTER: 0.20%\nExchange: XETRA",
-      "badge": "🌍 Global Diversification",
+      "stats": "Price: €126.28\nChange: ▼ 0.28%\nTER: 0.20%\nExchange: XETRA",
+      "badge": "Global Diversification",
       "badgeClass": "badge-hold",
-      "desc": "The iShares Core MSCI World UCITS ETF (EUNL.DE) offers broad diversification across developed market equities. Today's performance reflects the general market sentiment.",
-      "verdict": "A solid choice for long-term investors seeking exposure to global developed markets, offering diversification and cost-efficiency."
+      "desc": "The iShares Core MSCI World UCITS ETF (EUNL.DE) tracks global equities, and today's broad market decline impacted its performance. Investors are seeking stability as inflation concerns persist.",
+      "verdict": "A diversified approach to global equities, EUNL.DE offers long-term growth potential but will experience volatility in the current environment."
     },
     {
       "ticker": "4MMR.DE",
       "name": "Global X Defense Tech UCITS ETF · XETRA",
-      "stats": "Price: €26.57\nChange: ▲ 0.17%\nTER: 0.50%\nExchange: XETRA",
-      "badge": "📈 Emerging Growth",
+      "stats": "Price: €26.46\nChange: ▼ 0.40%\nTER: 0.50%\nExchange: XETRA",
+      "badge": "Emerging Markets Risk",
       "badgeClass": "badge-watch",
-      "desc": "The Xtrackers MSCI Emerging Markets Swap UCITS ETF (4MMR.DE) provides exposure to emerging market equities. Today's slight uptick suggests some resilience in these markets.",
-      "verdict": "Emerging markets offer higher growth potential but also come with increased volatility, making this ETF suitable for investors with a higher risk tolerance."
+      "desc": "The Xtrackers MSCI Emerging Markets UCITS ETF (4MMR.DE) experienced losses as emerging markets often underperform during periods of global economic uncertainty and rising interest rates.",
+      "verdict": "Emerging markets offer higher growth potential but come with increased risk, making this ETF a speculative play in the current climate."
     },
     {
       "ticker": "ITA",
       "name": "iShares U.S. Aerospace & Defense ETF · NYSE Arca",
       "stats": "Price: $72.75\nChange: ▼ 0.80%\nTER: 0.42%\nExchange: NYSE Arca",
-      "badge": "🇮🇹 Italian Focus",
+      "badge": "Italian Equities",
       "badgeClass": "badge-watch",
-      "desc": "The iShares MSCI Italy Capped UCITS ETF (ITA) tracks Italian equities. Today's performance aligns with the broader European market's cautious trading.",
-      "verdict": "For investors specifically targeting the Italian economy, this ETF offers focused exposure, though it carries country-specific risks."
+      "desc": "The iShares MSCI Italy Capped ETF (ITA) declined, reflecting broader European market weakness and specific concerns about the Italian economy amidst energy price volatility.",
+      "verdict": "Exposure to the Italian market presents unique risks and opportunities, but current macroeconomic conditions suggest caution."
     }
   ],
   "macro": [
     {
-      "theme": "📈 Inflation Watch",
-      "what": "Persistent inflation remains a key concern for central banks globally, influencing monetary policy decisions.",
-      "impact": "Higher interest rates could dampen economic growth and impact corporate earnings."
+      "theme": "📈 Inflationary Pressures",
+      "what": "Persistent high inflation figures continue to drive central bank policy, leading to aggressive interest rate hikes.",
+      "impact": "Increased borrowing costs, reduced consumer spending, and pressure on corporate earnings."
     },
     {
-      "theme": "🏦 Central Bank Policy",
-      "what": "Anticipation of future interest rate adjustments by major central banks continues to drive market sentiment.",
-      "impact": "Policy shifts can lead to significant volatility across asset classes."
+      "theme": "🏦 Central Bank Tightening",
+      "what": "Major central banks are signaling further monetary policy tightening to combat inflation, raising concerns about economic growth.",
+      "impact": "Higher interest rates across the board, increased volatility in financial markets, and potential for recession."
     },
     {
-      "theme": "💡 AI Revolution",
-      "what": "The rapid advancements and adoption of Artificial Intelligence are reshaping industries and investment opportunities.",
-      "impact": "Companies at the forefront of AI development are seeing increased investor interest and potential for high growth."
+      "theme": "⚡ Energy Market Volatility",
+      "what": "Geopolitical events and supply concerns continue to create significant price swings in oil and gas markets.",
+      "impact": "Impacts inflation, corporate costs, and consumer spending power."
     },
     {
-      "theme": "🌍 Geopolitical Tensions",
-      "what": "Ongoing global geopolitical events create uncertainty and can disrupt supply chains and trade.",
-      "impact": "Increased risk aversion and potential for market shocks."
+      "theme": "🇨🇳 China's Economic Slowdown",
+      "what": "Ongoing COVID-19 restrictions and structural issues are contributing to a slowdown in China's economic growth.",
+      "impact": "Reduced global demand for commodities and manufactured goods, affecting international trade."
     },
     {
-      "theme": "⚙️ Supply Chain Resilience",
-      "what": "Efforts to strengthen and diversify global supply chains are underway to mitigate future disruptions.",
-      "impact": "Potential for increased costs in the short term, but greater stability in the long run."
+      "theme": "⚙️ Supply Chain Disruptions",
+      "what": "Lingering supply chain issues, exacerbated by geopolitical tensions, continue to affect production and delivery times.",
+      "impact": "Contributes to inflation and limits the ability of companies to meet demand."
     }
   ],
   "calendar": [
     {
-      "date": "Wed Dec 16",
+      "date": "Wed Dec 16 2026",
       "event": "US Federal Reserve Interest Rate Decision",
-      "why": "Market participants will scrutinize the Fed's decision and forward guidance for clues on future monetary policy."
+      "why": "Market participants will scrutinize the Fed's decision and accompanying statement for clues on future monetary policy."
     },
     {
-      "date": "Wed Dec 16",
-      "event": "US EIA Crude Oil Stocks Change",
-      "why": "Inventories data can provide insights into global oil demand and influence energy prices."
+      "date": "Wed Dec 16 2026",
+      "event": "US Producer Price Index (PPI)",
+      "why": "PPI data provides insights into inflation trends at the wholesale level, which can foreshadow consumer price changes."
     },
     {
-      "date": "Thu Dec 17",
-      "event": "Bank of England Interest Rate Decision",
-      "why": "The BoE's monetary policy stance is crucial for the UK economy and its currency."
+      "date": "Thu Dec 17 2026",
+      "event": "European Central Bank (ECB) Monetary Policy Meeting",
+      "why": "The ECB's policy decisions and forward guidance are crucial for the outlook of the Eurozone economy."
     },
     {
-      "date": "Thu Dec 17",
-      "event": "Eurozone Consumer Price Index (CPI) - Final",
-      "why": "Final inflation figures for the Eurozone will offer a clearer picture of price pressures in the region."
+      "date": "Thu Dec 17 2026",
+      "event": "UK Inflation Rate (CPI)",
+      "why": "Higher-than-expected inflation in the UK could prompt further aggressive action from the Bank of England."
     },
     {
-      "date": "Fri Dec 18",
+      "date": "Fri Dec 18 2026",
       "event": "US Retail Sales",
-      "why": "A key indicator of consumer spending, vital for assessing the health of the US economy."
+      "why": "A key indicator of consumer spending, which is vital for economic growth."
     },
     {
-      "date": "Fri Dec 18",
-      "event": "Japan CPI",
-      "why": "Inflation data from Japan can impact global economic outlook and currency movements."
+      "date": "Fri Dec 18 2026",
+      "event": "US University of Michigan Consumer Sentiment",
+      "why": "Measures consumer confidence, a leading indicator of future spending patterns."
     }
   ],
   "quote": {
-    "text": "The biggest risk is not taking any risk... In a world that is changing really quickly, the only strategy that is guaranteed to fail is not taking risks.",
-    "source": "Mark Zuckerberg, Co-founder and CEO of Meta Platforms · 2017"
+    "text": "The biggest risk is not inflation, but the policy response to inflation.",
+    "source": "Anonymous Market Strategist · Dec 16, 2026"
   }
 };
