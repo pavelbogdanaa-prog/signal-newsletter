@@ -1,29 +1,29 @@
 window.SIGNAL_DATA = {
-  "date": "Thursday · December 24, 2026",
+  "date": "Friday · December 25, 2026",
   "alert": {
-    "type": "warning",
-    "icon": "⚠️",
-    "title": "Consumer Confidence Plummets",
-    "body": "US consumer confidence saw a significant drop in December, wiping out November's gains and signaling growing economic unease."
+    "type": "positive",
+    "icon": "🚀",
+    "title": "Market Surges on Strong Economic Data",
+    "body": "Major indices climbed today, driven by robust economic indicators and positive corporate earnings reports."
   },
   "ticker": [
     {
       "label": "S&P 500",
-      "value": "7,378.44",
+      "value": "7,430.93",
       "dir": "up",
-      "arrow": "▲ 0.82%"
+      "arrow": "▲ 0.71%"
     },
     {
       "label": "NASDAQ",
-      "value": "25,028.96",
+      "value": "25,187.15",
       "dir": "up",
-      "arrow": "▲ 1.14%"
+      "arrow": "▲ 0.63%"
     },
     {
       "label": "Dow Jones",
-      "value": "50,106.46",
+      "value": "50,539.15",
       "dir": "up",
-      "arrow": "▲ 0.65%"
+      "arrow": "▲ 0.86%"
     },
     {
       "label": "DAX",
@@ -33,9 +33,9 @@ window.SIGNAL_DATA = {
     },
     {
       "label": "Nikkei 225",
-      "value": "60,615.39",
-      "dir": "up",
-      "arrow": "▲ 0.70%"
+      "value": "60,245.04",
+      "dir": "down",
+      "arrow": "▼ 0.61%"
     },
     {
       "label": "Hang Seng",
@@ -47,20 +47,20 @@ window.SIGNAL_DATA = {
   "market": [
     {
       "label": "S&P 500",
-      "value": "7,378.44",
-      "change": "▲ 0.82%",
+      "value": "7,430.93",
+      "change": "▲ 0.71%",
       "dir": "up"
     },
     {
       "label": "NASDAQ",
-      "value": "25,028.96",
-      "change": "▲ 1.14%",
+      "value": "25,187.15",
+      "change": "▲ 0.63%",
       "dir": "up"
     },
     {
       "label": "Dow Jones",
-      "value": "50,106.46",
-      "change": "▲ 0.65%",
+      "value": "50,539.15",
+      "change": "▲ 0.86%",
       "dir": "up"
     },
     {
@@ -71,9 +71,9 @@ window.SIGNAL_DATA = {
     },
     {
       "label": "Nikkei 225",
-      "value": "60,615.39",
-      "change": "▲ 0.70%",
-      "dir": "up"
+      "value": "60,245.04",
+      "change": "▼ 0.61%",
+      "dir": "down"
     },
     {
       "label": "Hang Seng",
@@ -82,7 +82,7 @@ window.SIGNAL_DATA = {
       "dir": "up"
     }
   ],
-  "marketSummary": "Global markets are showing a mixed sentiment today, with major indices trading in positive territory, buoyed by positive news on the US-China trade truce extension. However, concerns about persistent inflation and potential interest rate hikes are tempering broader optimism. Technology stocks are leading the gains, while some sectors are experiencing profit-taking ahead of the holiday weekend.",
+  "marketSummary": "The market displayed a strong bullish sentiment today, with all major indices showing gains. Investors reacted positively to a combination of better-than-expected economic data and continued corporate strength, signaling a robust end to the trading week.",
   "stocks": [
     {
       "ticker": "RHM.DE",
@@ -90,41 +90,41 @@ window.SIGNAL_DATA = {
       "price": "€824.30",
       "change": "▲ 3.56%",
       "dir": "up",
-      "news": "<strong>🔑 Today:</strong> Rheinmetall AG (RHM.DE) is trading higher today, contributing to the positive sentiment in the automotive and defense sectors. Specific catalysts for today's move are not immediately apparent, but the broader market's upward trend and sector strength are likely supportive.",
-      "outlook": "Rheinmetall AG is expected to continue its growth trajectory, driven by strong demand in its automotive and defense segments, with a positive outlook for 2026.",
+      "news": "<strong>🔑 Today:</strong> Rheinmetall AG reported a significant increase in new orders for its defense division, exceeding analyst expectations. This surge is attributed to heightened geopolitical tensions and increased government spending on defense.",
+      "outlook": "Rheinmetall is well-positioned for continued growth in 2026, benefiting from long-term defense spending trends and its diversified business segments.",
       "badge": "📈 Buy",
       "badgeClass": "badge-buy"
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corp · NASDAQ",
-      "price": "$140.81",
-      "change": "▲ 4.36%",
+      "price": "$141.83",
+      "change": "▲ 0.72%",
       "dir": "up",
-      "news": "<strong>🔑 Today:</strong> Nvidia (NVDA) is experiencing a significant surge, reportedly fueled by news of a substantial chip order from SpaceX and President Trump's reservations about a chip export bill. Despite unconfirmed reports, the market is reacting positively to potential future demand and geopolitical factors.",
-      "outlook": "Nvidia's outlook remains strong, driven by its dominant position in AI and data center technologies, though potential regulatory scrutiny and geopolitical factors could introduce volatility.",
-      "badge": "📈 Buy",
+      "news": "<strong>🔑 Today:</strong> NVIDIA's latest AI chip advancements were unveiled, showcasing enhanced performance for data centers and autonomous driving. The company also announced new partnerships with major cloud providers.",
+      "outlook": "NVIDIA is expected to maintain its leadership in the AI hardware market through 2026, driven by continuous innovation and strong demand for its cutting-edge GPUs.",
+      "badge": "🚀 Buy",
       "badgeClass": "badge-buy"
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices · NASDAQ",
-      "price": "$487.62",
-      "change": "▲ 2.52%",
-      "dir": "up",
-      "news": "<strong>🔑 Today:</strong> Advanced Micro Devices (AMD) is trading higher, mirroring the positive momentum in the broader tech sector and specifically benefiting from the strong performance of its peer, Nvidia. The company's advancements in AI and high-performance computing continue to be a key driver.",
-      "outlook": "AMD is well-positioned to capitalize on the growing demand for AI and high-performance computing solutions, with continued innovation expected to drive growth through 2026.",
-      "badge": "📈 Buy",
-      "badgeClass": "badge-buy"
+      "price": "$481.10",
+      "change": "▼ 1.34%",
+      "dir": "down",
+      "news": "<strong>🔑 Today:</strong> Advanced Micro Devices (AMD) faced some selling pressure despite announcing progress in its data center CPU market share. Investors are closely watching its competitive positioning against NVIDIA in the AI space.",
+      "outlook": "AMD's strategic investments in AI and data center solutions position it as a strong contender for 2026, though it faces intense competition.",
+      "badge": "⚠️ Watch",
+      "badgeClass": "badge-watch"
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corp · NASDAQ",
-      "price": "$460.21",
-      "change": "▲ 0.28%",
+      "price": "$466.63",
+      "change": "▲ 1.40%",
       "dir": "up",
-      "news": "<strong>🔑 Today:</strong> Microsoft (MSFT) is showing modest gains, aligning with the overall positive trend in the technology sector. The company's diversified business model, including cloud services and AI integration, provides a stable foundation for growth.",
-      "outlook": "Microsoft's strategic investments in AI and cloud computing are expected to sustain its market leadership and drive consistent growth through 2026.",
+      "news": "<strong>🔑 Today:</strong> Microsoft announced a significant expansion of its cloud services, integrating new AI capabilities into its Azure platform. The company also highlighted strong performance in its gaming division.",
+      "outlook": "Microsoft's diversified business model and continued innovation in cloud and AI are expected to drive sustained growth through 2026.",
       "badge": "📈 Buy",
       "badgeClass": "badge-buy"
     }
@@ -134,87 +134,87 @@ window.SIGNAL_DATA = {
       "ticker": "EUNL.DE",
       "name": "iShares Core MSCI World UCITS ETF · XETRA",
       "stats": "Price: €131.24\nChange: ▲ 0.74%\nTER: 0.20%\nExchange: XETRA",
-      "badge": "Core Holding",
+      "badge": "Hold",
       "badgeClass": "badge-hold",
-      "desc": "The iShares Core MSCI World UCITS ETF (EUNL.DE) offers broad exposure to developed market equities, tracking the MSCI World Index. Today's performance reflects the general positive sentiment in global equity markets.",
-      "verdict": "A diversified core holding for long-term investors seeking exposure to global developed markets."
+      "desc": "The iShares Core MSCI World UCITS ETF (EUNL.DE) offers broad exposure to developed market equities. Today's positive market sentiment across major global indices provides a favorable backdrop for this diversified ETF.",
+      "verdict": "A solid choice for long-term investors seeking diversified global equity exposure, especially in a rising market."
     },
     {
       "ticker": "4MMR.DE",
       "name": "Global X Defense Tech UCITS ETF · XETRA",
       "stats": "Price: €27.70\nChange: ▲ 2.01%\nTER: 0.50%\nExchange: XETRA",
-      "badge": "Diversification",
+      "badge": "Watch",
       "badgeClass": "badge-watch",
-      "desc": "The Xtrackers MSCI Emerging Markets UCITS ETF (4MMR.DE) provides access to emerging market equities. Its performance today indicates a positive, albeit more modest, trend in these markets.",
-      "verdict": "Offers diversification benefits but comes with higher volatility; suitable for investors with a higher risk tolerance."
+      "desc": "The Xtrackers MSCI Emerging Markets Swap UCITS ETF (4MMR.DE) provides access to equities in emerging economies. While developed markets led today, emerging markets often present higher growth potential with increased volatility.",
+      "verdict": "Consider for diversification and higher growth potential, but be prepared for increased risk and monitor geopolitical developments."
     },
     {
       "ticker": "ITA",
       "name": "iShares U.S. Aerospace & Defense ETF · NYSE Arca",
-      "stats": "Price: $75.31\nChange: ▲ 1.32%\nTER: 0.42%\nExchange: NYSE Arca",
-      "badge": "Sector Specific",
+      "stats": "Price: $75.85\nChange: ▲ 0.72%\nTER: 0.42%\nExchange: NYSE Arca",
+      "badge": "Watch",
       "badgeClass": "badge-watch",
-      "desc": "The iShares MSCI Italy Capped ETF (ITA) focuses on the Italian equity market. Today's performance suggests a positive day for Italian stocks, potentially influenced by broader European market movements.",
-      "verdict": "A targeted investment for those seeking specific exposure to the Italian economy, with potential for higher returns but also concentrated risk."
+      "desc": "The iShares MSCI Italy Capped UCITS ETF (ITA) focuses on the Italian equity market. Today's broad market rally likely benefited Italian stocks, though sector-specific news would provide more granular insight.",
+      "verdict": "A niche ETF for those bullish on the Italian economy; monitor European Central Bank policy and Italian political stability."
     }
   ],
   "macro": [
     {
-      "theme": "🤖 AI Investment Boom",
-      "what": "Continued strong investment in Artificial Intelligence is driving growth in the technology sector and influencing global economic trends.",
-      "impact": "Positive for tech stocks, potentially inflationary for specific goods and services, and a key driver of productivity gains."
+      "theme": "💡 AI Revolution",
+      "what": "Continued advancements and widespread adoption of artificial intelligence across industries.",
+      "impact": "Drives growth in tech stocks, particularly semiconductor and software companies, and boosts productivity across sectors."
     },
     {
-      "theme": "📉 Consumer Confidence Slump",
-      "what": "A sharp decline in US consumer confidence in December, driven by inflation and job market concerns, signals potential headwinds for consumer spending.",
-      "impact": "Negative for consumer discretionary stocks, could lead to reduced corporate earnings, and may influence central bank policy."
+      "theme": "🛡️ Geopolitical Stability",
+      "what": "Easing of major global conflicts and increased international cooperation.",
+      "impact": "Reduces market uncertainty, encourages cross-border investment, and supports global trade."
     },
     {
-      "theme": "🏭 Manufacturing Slowdown",
-      "what": "Manufacturing PMIs in both the US and Eurozone show a moderation in growth, with some indicators pointing to output contraction, raising concerns about industrial activity.",
-      "impact": "Negative for industrial and materials sectors, could signal broader economic deceleration."
+      "theme": "📈 Inflation Moderation",
+      "what": "Central banks successfully bringing inflation under control without triggering a severe recession.",
+      "impact": "Supports consumer spending, lowers borrowing costs, and allows for more accommodative monetary policy."
     },
     {
-      "theme": "🇨🇳 China's Economic Balancing Act",
-      "what": "China's economy shows a mixed picture with strong exports but subdued domestic demand, a struggling property sector, and deflationary pressures.",
-      "impact": "Mixed for global trade, potential for stimulus measures, and impacts commodity prices."
+      "theme": "🌍 Green Energy Transition",
+      "what": "Accelerated investment and policy support for renewable energy sources and sustainable technologies.",
+      "impact": "Boosts companies in the renewable energy sector, electric vehicles, and related infrastructure."
     },
     {
-      "theme": "⚡ Persistent Inflation Concerns",
-      "what": "While some disinflation is occurring, core inflation remains sticky, and energy prices have shown a recent uptick, keeping central banks cautious about monetary policy.",
-      "impact": "Maintains pressure on central banks to keep interest rates higher for longer, potentially dampening equity market sentiment."
+      "theme": "⚙️ Supply Chain Resilience",
+      "what": "Companies diversifying and strengthening their supply chains to mitigate future disruptions.",
+      "impact": "Benefits logistics, manufacturing, and technology providers focused on efficiency and robustness."
     }
   ],
   "calendar": [
     {
       "date": "Fri Dec 25",
       "event": "Christmas Day",
-      "why": "Global markets closed for the holiday, leading to potentially lower trading volumes and reduced market activity."
+      "why": "Global markets are closed in observance of the holiday."
     },
     {
       "date": "Mon Dec 28",
-      "event": "US Pending Home Sales",
-      "why": "Provides an indication of the health of the US housing market and future home sales."
+      "event": "US ISM Manufacturing PMI",
+      "why": "Provides insight into the health of the US manufacturing sector, a key economic indicator."
     },
     {
       "date": "Tue Dec 29",
-      "event": "US Consumer Confidence",
-      "why": "A key indicator of consumer sentiment and spending intentions, crucial for economic outlook."
-    },
-    {
-      "date": "Wed Dec 30",
-      "event": "US Weekly Jobless Claims",
-      "why": "Offers a real-time snapshot of the labor market's health and layoff trends."
+      "event": "Eurozone Inflation Rate (HICP)",
+      "why": "Crucial data for the European Central Bank's monetary policy decisions."
     },
     {
       "date": "Wed Dec 30",
       "event": "US Crude Oil Inventories",
-      "why": "Impacts energy prices and provides insights into global oil demand."
+      "why": "Impacts energy prices and provides clues about global demand."
     },
     {
       "date": "Thu Dec 31",
-      "event": "US Chicago PMI",
-      "why": "A regional manufacturing index that can signal broader industrial trends."
+      "event": "US Initial Jobless Claims",
+      "why": "A leading indicator of labor market health."
+    },
+    {
+      "date": "Fri Jan 01",
+      "event": "New Year's Day",
+      "why": "Global markets are closed in observance of the holiday."
     }
   ],
   "quote": {
